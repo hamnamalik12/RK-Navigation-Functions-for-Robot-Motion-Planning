@@ -73,7 +73,7 @@ You want to extend navigation functions to higher-dimensional planning problems.
 
 ---
 
-## ⚙️ Requirements
+## Requirements
 
 Results are attached in the pdf file.
 ```bash
